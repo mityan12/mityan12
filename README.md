@@ -1,4 +1,4 @@
-## Hi there 👋
+## My name is Mitya Nigam and I am a computer science and communications major. I am graduating May 2029.
 
 <!--
 **mityan12/mityan12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
